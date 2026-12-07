@@ -5,25 +5,25 @@ The app needs **[Not Plex Server](https://github.com/UAFTV/Not-Plex-Server)** ru
 
 ## ⬇ Download
 
-### [**Download NotPlex.apk (latest version)**](https://github.com/UAFTV/Not-Plex/releases/latest/download/NotPlex.apk)
+### GitHub download: [**NotPlex-1.5.3.apk**](https://github.com/UAFTV/Not-Plex/releases/download/v1.5.3/NotPlex-1.5.3.apk)
+
+The file name shows the version. Older versions: [all releases](https://github.com/UAFTV/Not-Plex/releases).
 
 ### Downloader code: **1952878**
 
 On a Fire TV, Fire Stick, Android TV or Google TV, open the free **Downloader** app and type **1952878**.
 On a phone or tablet, open **aftv.news/1952878** in any browser.
-Both always get the latest version.
+The code always gets the newest version.
 
-Direct link (type it into a TV or another device):
+Downloader link (type it into a TV or another device):
 
 ```
 https://github.com/UAFTV/Not-Plex/releases/latest/download/NotPlex.apk
 ```
 
-Older versions and release notes: [all releases](https://github.com/UAFTV/Not-Plex/releases)
-
 ## Install on a phone or tablet
 
-1. Open the download link above on the phone (or type **aftv.news/1952878** in the browser) and download **NotPlex.apk**.
+1. On the phone, open the GitHub download above (or type **aftv.news/1952878** in the browser) and download the APK.
 2. Open the file. If Android asks, allow your browser to **install unknown apps**.
 3. Tap **Install**, then **Open**.
 
