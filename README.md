@@ -5,7 +5,7 @@ The app needs **[Not Plex Server](https://github.com/UAFTV/Not-Plex-Server)** ru
 
 ## ⬇ Download
 
-### GitHub download: [**NotPlex-1.5.3.apk**](https://github.com/UAFTV/Not-Plex/releases/download/v1.5.3/NotPlex-1.5.3.apk)
+### GitHub download: [**NotPlex-1.6.2.apk**](https://github.com/UAFTV/Not-Plex/releases/download/v1.6.2/NotPlex-1.6.2.apk)
 
 The file name shows the version. Older versions: [all releases](https://github.com/UAFTV/Not-Plex/releases).
 
