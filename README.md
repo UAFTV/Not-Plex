@@ -5,7 +5,7 @@ The app needs **[Not Plex Server](https://github.com/UAFTV/Not-Plex-Server)** ru
 
 ## ⬇ Download
 
-### GitHub download: [**NotPlex-1.6.2.apk**](https://github.com/UAFTV/Not-Plex/releases/download/v1.6.2/NotPlex-1.6.2.apk)
+### GitHub download: [**NotPlex-1.6.3.apk**](https://github.com/UAFTV/Not-Plex/releases/download/v1.6.3/NotPlex-1.6.3.apk)
 
 The file name shows the version. Older versions: [all releases](https://github.com/UAFTV/Not-Plex/releases).
 
@@ -50,6 +50,14 @@ https://github.com/UAFTV/Not-Plex/releases/latest/download/NotPlex.apk
 - Open a library for a poster grid with **Sort**, **Genre / Topic**, **Actor** and **Show** filters.
 - Long-press (or hold Select on) a title for Watchlist and Mark watched options.
 - **Search** finds titles, episodes, lessons, tracks, genres and actors.
+- **⋮ More → Manage** (main user only): change the poster and background (including your own pictures on the server PC),
+  edit the title and synopsis, fix the match, mark a home video, see play history and file info.
+
+## Updates
+
+In the app: **Settings → Check for app update** (version 1.6.3 and newer). It downloads the newest version from this
+page and Android asks you to confirm. The first time, Android asks you to allow Not Plex to install apps.
+On older versions, install the new one with Downloader code **1952878** — your servers and settings are kept.
 
 ---
 
